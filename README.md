@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Hi! My name is Dany Hussain, and I am currently a Data Engineer working with Snowflake, dbt, and Python. 
+
 <!--
 **danyhuss/danyhuss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
